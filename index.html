@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poetsen+One&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="images/favicon_io/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+    <div class="login">
+        <div class="container-sm">
+            <div class="boxItem mt-4 w-75 p-5 mx-auto">
+                <div class="header">
+                    <h1 class="text-center text-info">Smart Login System</h1>
+                </div>
+                <div class="signin ">
+                    <input id="enterEmail" class="form-control form-control-md mb-4" type="text"
+                        placeholder="Enter Your Email" aria-label="form-control-lg example">
+
+                    <input id="enterPass" class="form-control form-control-md" type="password"
+                        placeholder="Enter Your Password" aria-label="form-control-lg example">
+                    <p id="message" class="text-danger text-center mt-2 mb-4 "></p>
+
+                    <button onclick="loginEmail()" id="Login" class="w-100 btn btn-outline-info">Login</button>
+                </div>
+                <p class="text-white text-center mt-2">Don’t have an account?<a href="./signup.html" class="text-white"> Signup</a></p>
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>

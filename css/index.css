@@ -1,0 +1,23 @@
+body {
+    background-color: #24353F;
+    font-family: "Poetsen One", sans-serif;
+}
+
+.crud-form {
+    box-shadow: 0em 0em 1em 0.2em lavender;
+}
+
+input,
+textarea {
+    border: none !important;
+}
+
+.boxItem {
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+.box-nav{
+    background-color: #24353F  !important;
+      box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+    
+}
+
